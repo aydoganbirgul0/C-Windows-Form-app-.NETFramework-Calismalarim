@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35707.178
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GorselProg2025", "GorselProg2025\GorselProg2025.csproj", "{2A88D926-C8AF-4892-9F79-7AEF4EECDED2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MySqlUygulamalari", "MySqlUygulamalari\MySqlUygulamalari.csproj", "{D5EC0F89-863F-488E-9069-8A585CF70435}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2A88D926-C8AF-4892-9F79-7AEF4EECDED2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2A88D926-C8AF-4892-9F79-7AEF4EECDED2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2A88D926-C8AF-4892-9F79-7AEF4EECDED2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2A88D926-C8AF-4892-9F79-7AEF4EECDED2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D5EC0F89-863F-488E-9069-8A585CF70435}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D5EC0F89-863F-488E-9069-8A585CF70435}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D5EC0F89-863F-488E-9069-8A585CF70435}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D5EC0F89-863F-488E-9069-8A585CF70435}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5BB2C062-EB31-4DBF-90A0-4425C00918B0}
+	EndGlobalSection
+EndGlobal
